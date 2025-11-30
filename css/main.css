@@ -12,6 +12,34 @@ header {
   border-bottom: 1px solid var(--BG-gray);
 }
 
+#popup {
+  position: fixed;
+  z-index: 999;
+  left: calc(var(--base-unit) * 4);
+  top: calc(var(--base-unit) * 4);
+  width: 320px;
+  word-break: keep-all;
+  padding: var(--base-unit);
+  background-color: var(--white);
+  color: var(--dark-gray);
+  border-radius: var(--body);
+  box-shadow: 0 8px 8px rgba(0, 0, 0, 0.12);
+  display: flex;
+  flex-flow: column wrap;
+}
+.close_box {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 24px;
+}
+.close_btn {
+  font-weight: 700;
+  background: var(--BG-gray);
+  padding: 8px var(--body);
+  border-radius: var(--border-r);
+}
+
 .nav {
   display: flex;
   justify-content: space-between;
